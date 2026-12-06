@@ -23,4 +23,4 @@ bash
 git clone [https://github.com/Bonoto001/mini-claude-pet.git](https://github.com/Bonoto001/mini-claude-pet.git)
 cd mini-claude-pet
 pip install -r requirements.txt
-python main.py
+python claude.py

@@ -1,3 +1,5 @@
+❤️ FEED ME PLS ❤️ - https://boosty.to/bonoto/donate
+
 🧡 Mini Claude — Desktop Pet
 
 A tiny, interactive Claude mascot that lives on your Windows desktop. Throw him around with inertia, watch him do flips, or snap him onto any open window so he can chill while you work.
